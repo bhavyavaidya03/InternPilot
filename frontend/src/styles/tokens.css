@@ -1,0 +1,97 @@
+/* InternPilot Central Design Tokens
+ * Exact brand source-of-truth colors:
+ *   Background (Dark): #010402
+ *   Default Text (Dark): #F5E9FC
+ *   Primary (Cyan): #31D2D8
+ *   Secondary (Purple): #986FD3
+ *   Accent (Mustard): #C2AB00
+ */
+
+:root {
+  /* Source-of-truth brand palette */
+  --brand-obsidian: #010402;
+  --brand-lavender: #F5E9FC;
+  --brand-cyan: #31D2D8;
+  --brand-purple: #986FD3;
+  --brand-mustard: #C2AB00;
+
+  /* Typography */
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-pill: 9999px;
+
+  /* Brand Actions (constant across modes) */
+  --primary: var(--brand-cyan);
+  --primary-hover: color-mix(in srgb, var(--brand-cyan) 88%, var(--brand-obsidian));
+  --primary-active: color-mix(in srgb, var(--brand-cyan) 78%, var(--brand-obsidian));
+  --primary-ink: var(--brand-obsidian);
+
+  --secondary: var(--brand-purple);
+  --secondary-hover: color-mix(in srgb, var(--brand-purple) 88%, var(--brand-obsidian));
+  --secondary-ink: var(--brand-obsidian);
+
+  --accent: var(--brand-mustard);
+  --accent-ink: var(--brand-obsidian);
+
+  /* Dark Theme Surfaces & Typography (default) */
+  color-scheme: dark;
+  --bg-canvas: var(--brand-obsidian);
+  --bg-surface: color-mix(in srgb, var(--brand-lavender) 4%, var(--brand-obsidian));
+  --bg-surface-elevated: color-mix(in srgb, var(--brand-lavender) 8%, var(--brand-obsidian));
+  --bg-surface-hover: color-mix(in srgb, var(--brand-lavender) 12%, var(--brand-obsidian));
+  --bg-selected: color-mix(in srgb, var(--brand-cyan) 13%, var(--brand-obsidian));
+  --bg-secondary-soft: color-mix(in srgb, var(--brand-purple) 16%, var(--brand-obsidian));
+  --bg-accent-soft: color-mix(in srgb, var(--brand-mustard) 16%, var(--brand-obsidian));
+  --bg-danger-soft: rgba(244, 63, 94, 0.14);
+
+  --text-primary: var(--brand-lavender);
+  --text-secondary: color-mix(in srgb, var(--brand-lavender) 75%, var(--brand-obsidian));
+  --text-muted: color-mix(in srgb, var(--brand-lavender) 52%, var(--brand-obsidian));
+  --text-primary-accent: var(--brand-cyan);
+  --text-secondary-accent: var(--brand-purple);
+  --text-mustard-accent: var(--brand-mustard);
+  --text-danger: #fda4af;
+
+  --border-subtle: color-mix(in srgb, var(--brand-lavender) 11%, transparent);
+  --border-default: color-mix(in srgb, var(--brand-lavender) 18%, transparent);
+  --border-strong: color-mix(in srgb, var(--brand-lavender) 30%, transparent);
+  --border-focus: var(--brand-cyan);
+  --border-danger: rgba(251, 113, 133, 0.40);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.65), 0 0 0 1px color-mix(in srgb, var(--brand-lavender) 6%, transparent);
+  --shadow-elevated: 0 14px 34px rgba(0, 0, 0, 0.78);
+}
+
+:root.light {
+  color-scheme: light;
+  --bg-canvas: var(--brand-lavender);
+  --bg-surface: color-mix(in srgb, #ffffff 78%, var(--brand-lavender));
+  --bg-surface-elevated: color-mix(in srgb, var(--brand-purple) 7%, var(--brand-lavender));
+  --bg-surface-hover: color-mix(in srgb, var(--brand-purple) 13%, var(--brand-lavender));
+  --bg-selected: color-mix(in srgb, var(--brand-cyan) 18%, var(--brand-lavender));
+  --bg-secondary-soft: color-mix(in srgb, var(--brand-purple) 16%, var(--brand-lavender));
+  --bg-accent-soft: color-mix(in srgb, var(--brand-mustard) 18%, var(--brand-lavender));
+  --bg-danger-soft: rgba(225, 29, 72, 0.10);
+
+  --text-primary: var(--brand-obsidian);
+  --text-secondary: color-mix(in srgb, var(--brand-obsidian) 74%, var(--brand-lavender));
+  --text-muted: color-mix(in srgb, var(--brand-obsidian) 56%, var(--brand-lavender));
+  --text-primary-accent: color-mix(in srgb, var(--brand-cyan) 54%, var(--brand-obsidian));
+  --text-secondary-accent: color-mix(in srgb, var(--brand-purple) 70%, var(--brand-obsidian));
+  --text-mustard-accent: color-mix(in srgb, var(--brand-mustard) 60%, var(--brand-obsidian));
+  --text-danger: #be123c;
+
+  --border-subtle: color-mix(in srgb, var(--brand-obsidian) 11%, transparent);
+  --border-default: color-mix(in srgb, var(--brand-obsidian) 20%, transparent);
+  --border-strong: color-mix(in srgb, var(--brand-obsidian) 32%, transparent);
+  --border-focus: var(--brand-cyan);
+  --border-danger: rgba(190, 18, 60, 0.35);
+
+  --shadow-card: 0 1px 3px rgba(1, 4, 2, 0.06), 0 0 0 1px color-mix(in srgb, var(--brand-obsidian) 6%, transparent);
+  --shadow-elevated: 0 12px 28px rgba(1, 4, 2, 0.12);
+}
